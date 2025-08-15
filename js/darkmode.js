@@ -1,5 +1,5 @@
 const darkmode = document.getElementById("darkmode");
-darkmode.addEventListener("click", function() {
+darkmode.addEventListener("click", ()=> {
     document.body.classList.toggle("darkmode");
 
     if(document.body.classList.contains("darkmode")){
