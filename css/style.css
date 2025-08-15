@@ -1,0 +1,28 @@
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: whitesmoke;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+button {
+    padding: 10px ;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    background: #006d77;
+    color: white;
+}
+
+button:hover {
+    background: #004f55;
+}
+
+.darkmode {
+    background: #222;
+    color: white;
+}
